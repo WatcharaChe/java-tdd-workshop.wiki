@@ -65,4 +65,9 @@ modified:   fizzbuzz/src/test/java/FizzBuzzTest.java
 จะขึ้นตัวอักษรสีเขียวแบบนี้
 modified:   fizzbuzz/src/main/java/FizzBuzz.java
 modified:   fizzbuzz/src/test/java/FizzBuzzTest.java
+จากนั้น พิมพ์คำสั่ง 
+git commit -m "แก้ไข case ที่ 1 ..." เหมือนกับการ Snapshot code เวลานี้ลงไว้ใน Local (เครื่องของเรา) เพื่อเราสามารถย้อนกลับมาจุดนี้ได้
+-m คือ Message **** ต้องใส่เพื่อบอกว่าเราแก้อะไรบ้าง สำคัญมาก*****
+จากนั้นพิมพ์คำสั่ง
+git push origin master เพื่ออัพโหลด code ขึ้น GITHUB (ตรงคำว่า master เป็น branch เริ่มแรก ถ้าตอนสร้างโปรเจคครั้งแรกจะเป็น master แต่ถ้าทำงานไปเยอะๆ มีการแตก branch การ push สำคัญมากต้องดูให้ดี)
 
