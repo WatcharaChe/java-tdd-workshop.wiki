@@ -2,9 +2,7 @@
 ตรวจสอบเวอร์ชันของ java ด้วย command line
 กดปุุ่ม windows พิมพ์ cmd เปิด Command Prompt
 พิมพ์คำสั่ง
-
 java -version
-
 ถ้าขึ้น 
 'java' is not recognized as an internal or external command,
 operable program or batch file.
