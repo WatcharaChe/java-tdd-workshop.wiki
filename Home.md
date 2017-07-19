@@ -47,7 +47,22 @@ javac 1.8.0_141
 เข้าไปที่เว็บ https://github.com/up1/java-tdd-workshop/ (ต้องล็อคอิน GITHUB ก่อน)
 จากนั้นกดปุ่ม Fork ด้านมุมบนขวา (update 7/19/2017)
 เพื่อดึง code มาที่ github ของเรา
-จากนั้น
+จากนั้นไปที่  Repository ของ java-tdd-workshop ที่ fork มาเมื่อกี้ (https://github.com/WatcharaChe/java-tdd-workshop)
+กดปุ่ม Clone or Download สีเขียวๆ จากนั้น copy url มา (https://github.com/WatcharaChe/java-tdd-workshop.git)
 จากนั้นเปิด git bash ขึ้นมา (ถ้ายังไม่มีให้โหลดมาติดตั้งที่เครื่อง โดยไปที่เว็บ https://git-scm.com/downloads) update 7/19/2017
 ให้ Change directory ไปที่ folder ที่เราจะเก็บตัว Project ไว้ โดยใช้คำสั่ง cd อะไรก็ว่าไป
-จากนั้นพิมพ์ git clone
+จากนั้นพิมพ์ git clone url ในที่นี้คือ https://github.com/WatcharaChe/java-tdd-workshop.git จะพิมพ์คำสั่งเป็น
+git clone https://github.com/WatcharaChe/java-tdd-workshop.git
+รอดาวน์โหลด code จนเสร็จ
+เราจะได้ Project ที่เชื่อมกับ Github มาไว้ในเครื่องเราซึ่งในที่นี้มี 4 project คือ (fizzbuzz, range, prime_factor, format_phone_number)
+จากนั้นให้เราแก้ CODE ให้ผ่าน Test 1 แล้วเช็คสถานนะโดยใช้คำสั่ง
+git status
+จะขึ้นตัวอักษรสีแดงแบบนี้
+modified:   fizzbuzz/src/main/java/FizzBuzz.java
+modified:   fizzbuzz/src/test/java/FizzBuzzTest.java
+จากนั้นให้เราพิมพ์คำสั่ง git add . (.คือ ไฟล์ทั้งหมด น่าจะพิมพ์ -A ได้เหมือนกัน)
+แล้วพิมพ์คำสั่ง git status เช็คสถานะอีกครั้ง
+จะขึ้นตัวอักษรสีเขียวแบบนี้
+modified:   fizzbuzz/src/main/java/FizzBuzz.java
+modified:   fizzbuzz/src/test/java/FizzBuzzTest.java
+
