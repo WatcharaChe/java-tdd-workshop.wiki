@@ -1,5 +1,5 @@
 # เรียนการใช้ Java ผ่าน Command
-ตรวจสอบเวอร์ชันของ java ด้วย command line
+## ตรวจสอบเวอร์ชันของ java ด้วย command line
 กดปุุ่ม windows พิมพ์ cmd เปิด Command Prompt
 พิมพ์คำสั่ง
 java -version
@@ -14,7 +14,7 @@ Update 7/19/2017
 java version "1.8.0_141"
 Java(TM) SE Runtime Environment (build 1.8.0_141-b15)
 Java HotSpot(TM) 64-Bit Server VM (build 25.141-b15, mixed mode)
-ตรวจสอบ javac (Java compiler) ด้วยคำสั่ง
+## ตรวจสอบ javac (Java compiler) ด้วยคำสั่ง
 
 javac -version
 
